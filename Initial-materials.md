@@ -1,2 +1,2 @@
 Example:
-<http://avr.16mb.com/avr/avr-gsm/45-sistema-udalennogo-kontrolya-na-gsm-module-sim900d.html>
+<http://avrproject.ru/publ/sistema_udalennogo_kontrolja_na_gsm_module_sim900d/1-1-0-112>
